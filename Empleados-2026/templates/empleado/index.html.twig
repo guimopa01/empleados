@@ -1,0 +1,8 @@
+{% extends 'base.html.twig' %}
+{% block title %} Listado Empleados{% endblock %}
+{% block body %}
+<h1>Listado de Empleados</h1>
+{% for empleado in empleados %}
+	{% include 'partials/_ficha_empleado.html.twig' %}
+{% endfor %}
+{% endblock %}
